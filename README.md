@@ -1,4 +1,4 @@
-# NLP Story Generation
+# ScratchWriter
 
 Two story generators, side by side, with the honest difference between them
 spelled out: a **pretrained** small language model (distilgpt2) that writes
