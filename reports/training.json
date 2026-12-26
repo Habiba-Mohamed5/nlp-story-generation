@@ -1,0 +1,36 @@
+{
+  "corpus_tokens": 117401,
+  "vocab_size": 4754,
+  "sequences": 4891,
+  "history": [
+    {
+      "epoch": 1,
+      "loss": 6.2575,
+      "perplexity": 521.93,
+      "seconds": 10.1
+    },
+    {
+      "epoch": 2,
+      "loss": 5.8618,
+      "perplexity": 351.37,
+      "seconds": 19.4
+    },
+    {
+      "epoch": 3,
+      "loss": 5.7084,
+      "perplexity": 301.4,
+      "seconds": 29.7
+    }
+  ],
+  "seconds": 29.9,
+  "samples": [
+    {
+      "prompt": "the king",
+      "text": "the king grows have, and the said. the when he will, they a wood; said, and he, it after the had other that as every to told use the not of the, then she must a in the poor s. and and to the the care all said white for is, and the but well, and the grey sitting the. you course on that till place that the princess. and"
+    },
+    {
+      "prompt": "the girl",
+      "text": "the girl out thy; and and he away a kept was of sent one, to was and, but the said; i if he, i. but he seized that the fox over the at off he the overspread than had: and clack and to little by said was there child the; and the off! said the much the not king. that when i himself with who again, and the cart the,"
+    }
+  ]
+}

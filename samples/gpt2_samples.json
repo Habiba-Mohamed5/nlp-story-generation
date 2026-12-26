@@ -1,0 +1,28 @@
+{
+  "model": "distilgpt2",
+  "pretrained": true,
+  "fine_tuned_here": false,
+  "settings": {
+    "temperature": 0.9,
+    "top_p": 0.95,
+    "max_new_tokens": 90
+  },
+  "seconds": 6.5,
+  "samples": [
+    {
+      "prompt": "Once upon a time, in a village at the edge of the forest,",
+      "seed": 0,
+      "text": "Once upon a time, in a village at the edge of the forest, where people are gathering to eat and drink from their bamboo buns. In this sense the Chinese did not invent anything but traditional cooking techniques so they learned it very well using local ingredients like kite rice that made them popular with many villagers who went fishing or hunting for fish as part (of which is when you can buy fresh seafood).\nBut what was known by some locals living across India seems to be much different today than before \u2013 we know mostly"
+    },
+    {
+      "prompt": "The girl opened the wooden door and saw",
+      "seed": 0,
+      "text": "The girl opened the wooden door and saw a man sitting over her with his hands on the ground.\n\u203bYou, I have nothing to lose... But my sister can't help but feel very lost in how she felt when you did that? This was all an illusion! How could someone do something like this without knowing it?! You didn\u00b4t want me seeing your face again\u2026 Oh yes! Just so we know what happened between us first!! Why are there no words for these"
+    },
+    {
+      "prompt": "The old king promised half his kingdom to whoever could",
+      "seed": 0,
+      "text": "The old king promised half his kingdom to whoever could win.\u203a\nOn that day, the young prince returned home and began a quest for victory in order to defeat him. He met with King Dornai who had been sent back by an army of dragons as she was approaching Lord Gurney at night. But on Friday morning he came across something suspicious: Sir George VI's horse-drawn carriage took off from under Lady Lea (Lord V) while Prince Rimee rode over"
+    }
+  ]
+}

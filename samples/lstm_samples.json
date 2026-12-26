@@ -1,0 +1,22 @@
+{
+  "model": "word-level LSTM trained in this repo (train_lstm.py)",
+  "pretrained": false,
+  "settings": {
+    "temperature": 0.8,
+    "max_new_tokens": 80
+  },
+  "samples": [
+    {
+      "prompt": "the king",
+      "text": "the king grows have, and the said. the when he will, they a wood; said, and he, it after the had other that as every to told use the not of the, then she must a in the poor s. and and to the the care all said white for is, and the but well, and the grey sitting the. you course on that till place that the princess. and"
+    },
+    {
+      "prompt": "the girl",
+      "text": "the girl out thy; and and he away a kept was of sent one, to was and, but the said; i if he, i. but he seized that the fox over the at off he the overspread than had: and clack and to little by said was there child the; and the off! said the much the not king. that when i himself with who again, and the cart the,"
+    },
+    {
+      "prompt": "the old woman",
+      "text": "the old woman two will all your going off, the, and but one will. i to that the at and, began the of give, said down it misfortunes, and young all it that but the of to, and said and that the always there bridegroom they, and had went, the, answered ll she, ah i: but the of laid, and he have, the, the he that you,"
+    }
+  ]
+}
